@@ -19,4 +19,4 @@ Jenna Pfeifer compared the two formats for the same 74 images, in four online sa
   <figcaption>Each point is an image. Left: scores from ratings on a scale. Right: scores from choices between two images. In both, neutral images (grey) are the least intense.</figcaption>
 </figure>
 
-The manuscript is under review. An [earlier version](https://www.researchgate.net/publication/398142707) is available as a preprint, and the [data](https://doi.org/10.4121/b0e929ef-4e24-4a06-8d6a-c54ac4a6a304.v1) are public.
+The manuscript is under review. An [earlier version](https://www.researchgate.net/publication/398142707) is available as a preprint.
