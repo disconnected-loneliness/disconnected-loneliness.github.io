@@ -18,4 +18,4 @@ Jenna Pfeifer vergeleek beide methoden voor dezelfde 74 beelden, in vier online 
   <figcaption>Elk punt is een beeld. Links de scores op een schaal, rechts de scores uit de keuzes tussen twee beelden. In beide gevallen zijn neutrale beelden (grijs) het minst intens.</figcaption>
 </figure>
 
-Het manuscript is ingediend bij een tijdschrift. Een [eerdere versie](https://www.researchgate.net/publication/398142707) is beschikbaar als preprint, en de [data](https://doi.org/10.4121/b0e929ef-4e24-4a06-8d6a-c54ac4a6a304.v1) zijn openbaar.
+Het manuscript is ingediend bij een tijdschrift. Een [eerdere versie](https://www.researchgate.net/publication/398142707) is beschikbaar als preprint.
