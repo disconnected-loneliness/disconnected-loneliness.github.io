@@ -46,12 +46,6 @@
   venue: 4TU.ResearchData
   url: https://doi.org/10.4121/0f103cfd-9c40-488c-906f-1e401531da40
 - type: dataset
-  year: 2026
-  authors: Pfeifer, J., De Winter, J. C. F., Dodou, D., & Eisma, Y. B.
-  title: Comparing Likert and forced-choice formats in affective image evaluation
-  venue: 4TU.ResearchData
-  url: https://doi.org/10.4121/b0e929ef-4e24-4a06-8d6a-c54ac4a6a304.v1
-- type: dataset
   year: 2025
   authors: Pfeifer, J., De Winter, J. C. F., Dodou, D., & Eisma, Y. B.
   title: "Loneliness, personality, and attention to AI-generated images depicting social threat: An eye tracking study"
